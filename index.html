@@ -179,7 +179,7 @@ function l1(s){
 function l2(s){
  add(s,`<p class="say">Nitho unnapudu nenu chala happy ga unthanu varshitha, your presence mean a lot to me</p>`);
  const video=(src,line)=>box=>{const f=add(box,`<figure class="pola"><video src="videos/${src}.mp4" controls playsinline preload="metadata"></video><figcaption>${line}</figcaption></figure>`),v=f.querySelector('video');
-  v.onplay=()=>{stopMusic();document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())};v.play().catch(()=>{});return f};
+   v.onplay=()=>{stopMusic();document.querySelectorAll('video').forEach(o=>o!==v&&o.pause())};return f};
  reveal(s,[video('v1','First video edhi chudu'),video('v2','Edhi gurthundha?'),video('v3','Edhi assalu marchipolemu kadhaa')],n=>['Play the first video','Next video','One more video'][n],()=>{next(s,2);
   add(s,`<button class="btn">Continue to level 3</button>`).onclick=()=>go(3)})}
 
